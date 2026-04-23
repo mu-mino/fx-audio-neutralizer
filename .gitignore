@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Audio artifacts and training data
+*.wav
+*.mp3
+
+# Output directories
+cleaned_out/
+cleaned_outputs/
